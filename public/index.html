@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NGINX Practice</title>
+</head>
+<body>
+    <h1>NGINX Load Balancer Practice</h1>
+    <h2 id="server"></h2>
+
+    <script>
+        fetch("/api/server")
+            .then(res => res.json())
+            .then(data => {
+                document.getElementById("server").innerText =
+                    `Response from Server: ${data.port}`;
+            });
+    </script>
+</body>
+</html>
